@@ -1,0 +1,153 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Aswin Das T Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Aswin Das T, full-stack developer. Visitors see an an About section with a full-length photo, a scrolling name banner, projects, travel photos, certifications and contact details. Grid paper scrapbook style.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Caveat:wght@600&display=swap">
+<style>
+/* layout: scrapbook poster on grid paper: title, about, torn band, work, travel, contact */
+:root{--paper:#ececea;--line:#d6d6d3;--ink:#161616;--mute:#55534f;--red:#f02d2d;--white:#fff;
+--wide:'Archivo','Arial Black',sans-serif;--body:'Archivo',system-ui,sans-serif;--hand:'Caveat',cursive;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper) linear-gradient(var(--line) 1px,transparent 1px) 0 0/28px 28px;color:var(--ink);font:400 15px/1.6 var(--body);overflow-x:hidden}
+body{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:28px 28px}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--wide);font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,5vw,46px);margin-bottom:28px}
+h3{font-size:19px;margin-bottom:10px}
+a{color:inherit;text-underline-offset:3px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+section{padding-block:56px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding-block:18px;font-weight:700;font-size:13px;text-transform:uppercase}
+nav a{text-decoration:none}
+header{text-align:center;padding-block:36px 20px}
+.kick{display:flex;justify-content:space-between;font-weight:800;font-stretch:125%;font-size:clamp(11px,2vw,17px);text-transform:uppercase;max-width:900px;margin:0 auto}
+h1{font-size:clamp(33px,10.4vw,116px);display:flex;justify-content:center;align-items:center;white-space:nowrap}
+h1 img{width:1.12em;height:1.12em;border-radius:50%;margin:0 .02em;border:.045em solid var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.note{font:600 26px/1 var(--hand);display:inline-block;transform:rotate(-5deg);margin-top:8px}
+.sym{font-size:34px;letter-spacing:6px;margin-top:14px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr) minmax(0,1fr);gap:clamp(14px,3.4vw,36px);align-items:start}
+.about>*{min-width:0}
+.gap{margin-top:28px}
+.photo{position:relative;border:1px solid var(--red);padding:8px}
+.photo img{display:block;width:100%;height:auto}
+.photo i{position:absolute;width:9px;height:9px;background:var(--white);border:1px solid var(--red)}
+.photo i:nth-of-type(1){left:-5px;top:-5px}.photo i:nth-of-type(2){right:-5px;top:-5px}.photo i:nth-of-type(3){left:-5px;bottom:-5px}.photo i:nth-of-type(4){right:-5px;bottom:-5px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.tiles b{aspect-ratio:1;display:grid;place-items:center;border-radius:12px;background:var(--ink);color:var(--white);font-size:17px}
+.tiles b:nth-child(3n+2){background:var(--red)}
+.small{font-size:13px;color:var(--mute)}
+.edu{margin:0 0 14px}
+.edu b{display:block}
+.band{position:relative;height:clamp(360px,52vw,560px);margin-block:30px;overflow:hidden}
+.strip{position:absolute;left:0;right:0;top:24%;height:52%;background:#111;display:flex;align-items:center;overflow:hidden;
+clip-path:polygon(0 7%,6% 2%,13% 8%,21% 1%,30% 6%,41% 0,52% 7%,63% 2%,72% 8%,84% 1%,92% 6%,100% 0,100% 93%,91% 99%,83% 92%,71% 100%,60% 94%,48% 99%,37% 92%,26% 98%,15% 93%,7% 100%,0 94%)}
+.run{display:flex;width:max-content;animation:run 22s linear infinite;color:var(--white);font:900 clamp(56px,11vw,140px)/1 var(--wide);font-stretch:125%;white-space:nowrap}
+.run span{padding-right:.4em}
+@keyframes run{to{transform:translateX(-50%)}}
+.band>img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;width:auto;max-width:none;
+filter:drop-shadow(5px 0 0 var(--red)) drop-shadow(-5px 0 0 var(--red)) drop-shadow(0 -5px 0 var(--red))}
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:34px}
+.pol{background:var(--white);padding:14px 14px 20px;box-shadow:0 8px 22px #0002;transform:rotate(-1.2deg);min-width:0;margin:0}
+.pol:nth-child(even){transform:rotate(1.2deg)}
+.pol>img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;margin-bottom:14px}
+.cap{font:600 20px/1 var(--hand);color:var(--mute);margin:-8px 0 14px}
+.pol ul{padding-left:18px;margin:8px 0 12px}
+.stack{font-size:13px;font-weight:700}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.gal .pol{padding:10px 10px 34px}
+.gal .pol>img{aspect-ratio:3/4;margin:0;transition:transform .25s}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.cols>div{min-width:0}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding-block:10px;border-top:2px solid var(--ink)}
+.list span{display:block;font-size:13px;color:var(--mute)}
+footer{background:#111;color:var(--white);padding-block:56px}
+.contact{display:grid;gap:14px;font-size:clamp(15px,3vw,22px);font-weight:700}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;overflow-wrap:anywhere}
+.row small{width:80px;font-size:12px;text-transform:uppercase;color:#aaa}
+button,.btn{font:700 12px var(--body);border:2px solid var(--white);background:none;color:var(--white);border-radius:99px;padding:5px 14px;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover{background:var(--red);border-color:var(--red);color:var(--white)}
+@media(max-width:860px){.about{font-size:13px}.about h3{font-size:14px}.about .small{font-size:11.5px}.tiles{gap:6px}.tiles b{font-size:13px;border-radius:8px}}
+@media(max-width:560px){.about{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.about>div:last-child{grid-column:1/-1}}
+@media(max-width:860px){.work,.cols{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr)}section{padding-block:40px}}
+@media(prefers-reduced-motion:reduce){.run{animation:none}html{scroll-behavior:auto}}
+</style>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#work">Projects</a><a href="#more">Certificates</a><a href="#travel">Travel</a><a href="#contact">Contact</a></nav>
+<header class="wrap">
+<div class="kick"><span>Full-Stack Developer</span><span>2026</span></div>
+<h1><span class="sr">Portfolio</span><span aria-hidden="true">PORTF</span><img src="img/head.webp" alt=""><span aria-hidden="true">LIO</span></h1>
+<div class="note">↑ Aswin Das T</div>
+<div class="sym" aria-hidden="true">✸✦✤</div>
+</header>
+<main>
+<section id="about" class="wrap about">
+<div class="photo"><img src="img/front.webp" alt="Aswin Das T standing with arms crossed"><i></i><i></i><i></i><i></i></div>
+<div>
+<h2 style="margin-bottom:14px">Hello</h2>
+<p><b>Hi, I'm Aswin Das T.</b></p>
+<p>I'm a 2026 Computer Science graduate from Palakkad, Kerala. I build real-world web and mobile applications, and I care about code that is efficient, scalable and easy to maintain.</p>
+<p>Alongside my core engineering studies, I pursued an Open Minor in Financial Management, which included subjects such as Human Resource Management, Marketing Management, Financial Analytics and Financial Accounting.</p>
+<h3 class="gap">Education</h3>
+<p class="edu"><b>B.Tech, Computer Science and Engineering</b><span class="small">Lovely Professional University, Punjab · Aug 2022 – May 2026</span></p>
+<p class="edu"><b>Class XII · 80%</b><span class="small">Government Higher Secondary School, Cherpulassery · 2020 – 2022</span></p>
+<p class="edu"><b>Class X · 94.4%</b><span class="small">Government Higher School, Cherpulassery · 2017 – 2020</span></p>
+</div>
+<div>
+<h3>Skills</h3>
+<div class="tiles" aria-hidden="true"><b>Re</b><b>Ts</b><b>Js</b><b>No</b><b>Py</b><b>C++</b><b>Jv</b><b>Pg</b></div>
+<p class="small"><b>Languages:</b> Python, JavaScript, TypeScript, C++, Java<br><b>Frontend:</b> React, React Native, HTML5, CSS, Tailwind CSS, responsive design<br><b>Backend:</b> Node.js, Express.js, REST APIs, Socket.io<br><b>Database:</b> PostgreSQL, SQL, Supabase<br><b>Tools:</b> Git, GitHub, VS Code, Vercel, Postman<br><b>Concepts:</b> OOP, data structures and algorithms, real-time communication</p>
+<h3 style="margin-top:28px">Experience</h3>
+<p class="edu"><b>Freelance AI Trainer / Evaluator</b><span class="small">Outlier AI · Nov 2024 – Mar 2025</span></p>
+<p class="small">Evaluated AI responses for accuracy and instruction-following, refined prompts, and gave structured feedback to improve models.</p>
+</div>
+</section>
+<div class="band"><div class="strip" aria-hidden="true"><div class="run"><span>ASWIN DAS T ✸✦✤ DEVELOPER ✸✦✤</span><span>ASWIN DAS T ✸✦✤ DEVELOPER ✸✦✤</span></div></div><img src="img/face.webp" alt="Portrait of Aswin Das T"></div>
+<section id="work" class="wrap">
+<h2>The stuff I built</h2>
+<div class="work">
+<article class="pol"><img src="img/berry.webp" alt="BERRY bakery home page"><h3>BERRY</h3><p><b>Full-stack bakery e-commerce platform</b> · Jun 2026</p>
+<ul><li>Product discovery, custom cake requests, cart, checkout, orders, reviews, coupons and admin workflows</li><li>Authentication, role-based access, Row-Level Security, server-side validation and REST APIs</li><li>Images on Supabase Storage, deployed on Vercel with database migrations</li></ul>
+<p class="stack">React · TypeScript · Node.js · Express · PostgreSQL · Supabase · Tailwind · Vercel</p><a href="https://github.com/aswindast/berry-bakery" target="_blank" rel="noopener"><b>View code on GitHub ↗</b></a></article>
+<article class="pol"><img src="img/chalo.webp" alt="Concept design of a bus tracking dashboard"><p class="cap">Concept design</p><h3>ChaloPB</h3><p><b>Real-time bus tracking, web and mobile</b> · Apr 2026</p>
+<ul><li>Live bus location, routes and estimated arrival information</li><li>Real-time updates over Socket.IO and WebSockets</li><li>Responsive web and mobile interfaces with React and React Native</li></ul>
+<p class="stack">React · React Native · Node.js · Supabase · PostgreSQL · Socket.IO · Tailwind</p><a href="https://github.com/aswindast/ChaloPB" target="_blank" rel="noopener"><b>View code on GitHub ↗</b></a></article>
+</div>
+</section>
+<section id="more" class="wrap cols">
+<div><h3>Certifications</h3><ul class="list"><li><b>Forward Deployed Engineer</b><span>Solutiongigs · Nov 2026</span></li><li><b>Cloud Computing</b><span>NPTEL · Apr 2025</span></li><li><b>Data Structures and Algorithms Specialization</b><span>Coursera · Dec 2023</span></li><li><b>Front-End Web Development using JavaScript and React.js</b><span>DevTown · Nov 2022</span></li></ul></div>
+<div><h3>Training</h3><ul class="list"><li><b>C++ and Object-Oriented Programming</b><span>Lovely Professional University · Jun – Jul 2024 · A grade</span></li><li><b>Front-End Development and Python</b><span>Cipher Schools · Sep 2022 – Jan 2023</span></li></ul></div>
+<div><h3>Achievements</h3><ul class="list"><li><b>Black Belt in Martial Arts</b><span>Jun 2021</span></li><li><b>NSS and NCC Volunteer</b><span>Jan 2018 – Jan 2022</span></li></ul></div>
+</section>
+<section id="travel" class="wrap">
+<h2>On the road</h2>
+<div style="max-width:60ch;margin:-10px 0 32px"><p style="font:900 clamp(20px,3vw,28px)/1.2 var(--wide);font-stretch:115%;margin:0 0 12px">From Kerala, always up for the next road.</p><p style="margin:0;font-size:17px">I&#39;ve travelled across North and South India, picking up new food, cultures and stories in every state. College in Punjab opened up even more of the country to me, along with friends from all over it and memories I still carry.</p></div>
+<div class="gal">
+<figure class="pol"><img src="img/t-night.webp" alt="Aswin sitting in deep snow at dusk"></figure>
+<figure class="pol"><img src="img/t-dog.webp" alt="Aswin petting a large dog in the hills"></figure>
+<figure class="pol"><img src="img/t-ride.webp" alt="Aswin beside a motorcycle on a mountain road"></figure>
+<figure class="pol"><img src="img/t-snow.webp" alt="Aswin laughing during a snowfall"></figure>
+</div>
+</section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p>I'm looking for entry-level software development roles.</p>
+<div class="contact">
+<div class="row"><small>Email</small><a href="mailto:aswinrono34@gmail.com">aswinrono34@gmail.com</a><button data-copy="aswinrono34@gmail.com">Copy</button></div>
+<div class="row"><small>Phone</small><a href="tel:+919207916176">+91 92079 16176</a><button data-copy="+919207916176">Copy</button></div>
+<div class="row"><small>GitHub</small><a href="https://github.com/aswindast" target="_blank" rel="noopener">github.com/aswindast</a></div>
+<div class="row"><small>LinkedIn</small><a href="https://www.linkedin.com/in/aswindast34/" target="_blank" rel="noopener">linkedin.com/in/aswindast34</a></div>
+<!--RESUME-->
+</div></div></footer>
+<script>
+(function(){
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
+var t=b.dataset.copy;function sel(){var r=document.createRange();r.selectNodeContents(b.previousElementSibling);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selected'}
+if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'},sel);else sel()})});
+})();
+</script>
+
+</body></html>
